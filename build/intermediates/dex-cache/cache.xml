@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<items version="2" >
+
+    <item
+        is-multidex="true"
+        jar="/home/kangyue/nxMobile/ARProjects/Pics.Info2/openCVTutorial1CameraPreview/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.4.0/jars/classes.jar"
+        jumboMode="false"
+        optimize="true"
+        revision="24.0.3"
+        sha1="548f06de403a9409f00554b3ee12a9fdea0e236c">
+        <dex dex="/home/kangyue/nxMobile/ARProjects/Pics.Info2/openCVTutorial1CameraPreview/build/intermediates/transforms/dex/debug/folders/1000/10/com.android.support-appcompat-v7-23.4.0_111b991553c5de1163c91fc267cb09fcb5356d04/classes.dex" />
+    </item>
+    <item
+        is-multidex="false"
+        jar="/home/kangyue/nxMobile/ARProjects/Pics.Info2/openCVTutorial1CameraPreview/build/intermediates/exploded-aar/Pics.Info2/openCVLibrary300/unspecified/jars/classes.jar"
+        jumboMode="false"
+        optimize="true"
+        revision="24.0.3"
+        sha1="94c8a8bd802e3fd35c91643aad1a949a5a2227e2">
+        <dex dex="/home/kangyue/nxMobile/ARProjects/Pics.Info2/openCVTutorial1CameraPreview/build/intermediates/pre-dexed/debug/Pics.Info2-openCVLibrary300-unspecified_a27dc2905d585901c4d20ad168f5eba27f61ea0e.jar" />
+    </item>
+    <item
+        is-multidex="false"
+        jar="/home/kangyue/nxMobile/ARProjects/Pics.Info2/openCVTutorial1CameraPreview/build/intermediates/exploded-aar/com.android.support/support-vector-drawable/23.4.0/jars/classes.jar"
+        jumboMode="false"
+        optimize="true"
+        revision="24.0.3"
+        sha1="c2c594cace5d83a3227b2b6e658ecbfd586d3ed9">
+        <dex dex="/home/kangyue/nxMobile/ARProjects/Pics.Info2/openCVTutorial1CameraPreview/build/intermediates/pre-dexed/debug/com.android.support-support-vector-drawable-23.4.0_0c5d1d84137817cce151a959067686d30251d0f7.jar" />
+    </item>
+    <item
+        is-multidex="true"
+        jar="/home/kangyue/nxMobile/ARProjects/Pics.Info2/openCVTutorial1CameraPreview/build/intermediates/exploded-aar/com.android.support.constraint/constraint-layout/1.0.2/jars/classes.jar"
+        jumboMode="false"
+        optimize="true"
+        revision="24.0.3"
+        sha1="44ee06abb66da30f5855e6bf54574e64cdcd982a">
+        <dex dex="/home/kangyue/nxMobile/ARProjects/Pics.Info2/openCVTutorial1CameraPreview/build/intermediates/transforms/dex/debug/folders/1000/10/com.android.support.constraint-constraint-layout-1.0.2_70874a29108a60ab5c1d801cb3d43eae26d30097/classes.dex" />
+    </item>
+    <item
+        is-multidex="false"
+        jar="/home/kangyue/nxMobile/ARProjects/Pics.Info2/openCVTutorial1CameraPreview/build/intermediates/exploded-aar/com.android.support/appcompat-v7/23.4.0/jars/classes.jar"
+        jumboMode="false"
+        optimize="true"
+        revision="24.0.3"
+        sha1="548f06de403a9409f00554b3ee12a9fdea0e236c">
+        <dex dex="/home/kangyue/nxMobile/ARProjects/Pics.Info2/openCVTutorial1CameraPreview/build/intermediates/pre-dexed/debug/com.android.support-appcompat-v7-23.4.0_111b991553c5de1163c91fc267cb09fcb5356d04.jar" />
+    </item>
+    <item
+        is-multidex="true"
+        jar="/home/kangyue/nxMobile/tools/sdk/extras/android/m2repository/com/android/support/support-annotations/23.4.0/support-annotations-23.4.0.jar"
+        jumboMode="false"
+        optimize="true"
+        revision="24.0.3"
+        sha1="ffbe55fdb2bb456b1485831706a9eac3300bb6b8">
+        <dex dex="/home/kangyue/nxMobile/ARProjects/Pics.Info2/openCVTutorial1CameraPreview/build/intermediates/transforms/dex/debug/folders/1000/10/support-annotations-23.4.0_bc4be5dc13298177020ed4ff79549532c5df28be/classes.dex" />
+    </item>
+    <item
+        is-multidex="true"
+        jar="/home/kangyue/nxMobile/tools/sdk/extras/m2repository/com/android/support/constraint/constraint-layout-solver/1.0.2/constraint-layout-solver-1.0.2.jar"
+        jumboMode="false"
+        optimize="true"
+        revision="24.0.3"
+        sha1="b9cd8fc6bd15cb915735d34535db30ece0c44603">
+        <dex dex="/home/kangyue/nxMobile/ARProjects/Pics.Info2/openCVTutorial1CameraPreview/build/intermediates/transforms/dex/debug/folders/1000/10/constraint-layout-solver-1.0.2_f826f34c1fd3274d492917da23f2bf4e54bdff56/classes.dex" />
+    </item>
+    <item
+        is-multidex="false"
+        jar="/home/kangyue/nxMobile/ARProjects/Pics.Info2/openCVTutorial1CameraPreview/build/intermediates/exploded-aar/com.android.support/support-v4/23.4.0/jars/classes.jar"
+        jumboMode="false"
+        optimize="true"
+        revision="24.0.3"
+        sha1="67bd36ee9340ec7c254108936ad16b24bed160cc">
+        <dex dex="/home/kangyue/nxMobile/ARProjects/Pics.Info2/openCVTutorial1CameraPreview/build/intermediates/pre-dexed/debug/com.android.support-support-v4-23.4.0_a79d2cf6e0eaacfe19d644b40119743dcabc36cf.jar" />
+    </item>
+    <item
+        is-multidex="true"
+        jar="/home/kangyue/nxMobile/ARProjects/Pics.Info2/openCVTutorial1CameraPreview/libs/android-support-v4.jar"
+        jumboMode="false"
+        optimize="true"
+        revision="24.0.3"
+        sha1="b6c138ba72ce38beda559df33d369856854fd6f5">
+        <dex dex="/home/kangyue/nxMobile/ARProjects/Pics.Info2/openCVTutorial1CameraPreview/build/intermediates/transforms/dex/debug/folders/1000/2/android-support-v4_cd56f5dd94cb3ec8b41787bbdaff6db651a54765/classes.dex" />
+    </item>
+    <item
+        is-multidex="true"
+        jar="/home/kangyue/nxMobile/ARProjects/Pics.Info2/openCVTutorial1CameraPreview/build/intermediates/exploded-aar/com.android.support/support-v4/23.4.0/jars/libs/internal_impl-23.4.0.jar"
+        jumboMode="false"
+        optimize="true"
+        revision="24.0.3"
+        sha1="ea3c07504d2c8f4b13aa17c45c1b68ed9c1c3674">
+        <dex dex="/home/kangyue/nxMobile/ARProjects/Pics.Info2/openCVTutorial1CameraPreview/build/intermediates/transforms/dex/debug/folders/1000/10/internal_impl-23.4.0_81651ae27b4b462fbe7c0454f9686e2aecd340cc/classes.dex" />
+    </item>
+    <item
+        is-multidex="false"
+        jar="/home/kangyue/nxMobile/tools/sdk/extras/m2repository/com/android/support/constraint/constraint-layout-solver/1.0.2/constraint-layout-solver-1.0.2.jar"
+        jumboMode="false"
+        optimize="true"
+        revision="24.0.3"
+        sha1="b9cd8fc6bd15cb915735d34535db30ece0c44603">
+        <dex dex="/home/kangyue/nxMobile/ARProjects/Pics.Info2/openCVTutorial1CameraPreview/build/intermediates/pre-dexed/debug/constraint-layout-solver-1.0.2_f826f34c1fd3274d492917da23f2bf4e54bdff56.jar" />
+    </item>
+    <item
+        is-multidex="false"
+        jar="/home/kangyue/nxMobile/ARProjects/Pics.Info2/openCVTutorial1CameraPreview/build/intermediates/exploded-aar/com.android.support.constraint/constraint-layout/1.0.2/jars/classes.jar"
+        jumboMode="false"
+        optimize="true"
+        revision="24.0.3"
+        sha1="44ee06abb66da30f5855e6bf54574e64cdcd982a">
+        <dex dex="/home/kangyue/nxMobile/ARProjects/Pics.Info2/openCVTutorial1CameraPreview/build/intermediates/pre-dexed/debug/com.android.support.constraint-constraint-layout-1.0.2_70874a29108a60ab5c1d801cb3d43eae26d30097.jar" />
+    </item>
+    <item
+        is-multidex="true"
+        jar="/home/kangyue/nxMobile/ARProjects/Pics.Info2/openCVTutorial1CameraPreview/build/intermediates/exploded-aar/com.android.support/support-v4/23.4.0/jars/classes.jar"
+        jumboMode="false"
+        optimize="true"
+        revision="24.0.3"
+        sha1="67bd36ee9340ec7c254108936ad16b24bed160cc">
+        <dex dex="/home/kangyue/nxMobile/ARProjects/Pics.Info2/openCVTutorial1CameraPreview/build/intermediates/transforms/dex/debug/folders/1000/10/com.android.support-support-v4-23.4.0_a79d2cf6e0eaacfe19d644b40119743dcabc36cf/classes.dex" />
+    </item>
+    <item
+        is-multidex="true"
+        jar="/home/kangyue/nxMobile/ARProjects/Pics.Info2/openCVTutorial1CameraPreview/build/intermediates/exploded-aar/Pics.Info2/openCVLibrary300/unspecified/jars/classes.jar"
+        jumboMode="false"
+        optimize="true"
+        revision="24.0.3"
+        sha1="94c8a8bd802e3fd35c91643aad1a949a5a2227e2">
+        <dex dex="/home/kangyue/nxMobile/ARProjects/Pics.Info2/openCVTutorial1CameraPreview/build/intermediates/transforms/dex/debug/folders/1000/4/Pics.Info2-openCVLibrary300-unspecified_a27dc2905d585901c4d20ad168f5eba27f61ea0e/classes.dex" />
+    </item>
+    <item
+        is-multidex="true"
+        jar="/home/kangyue/nxMobile/ARProjects/Pics.Info2/openCVTutorial1CameraPreview/build/intermediates/exploded-aar/com.android.support/animated-vector-drawable/23.4.0/jars/classes.jar"
+        jumboMode="false"
+        optimize="true"
+        revision="24.0.3"
+        sha1="de4db3785756bfb0915a9f59a9b3f2fea7407be4">
+        <dex dex="/home/kangyue/nxMobile/ARProjects/Pics.Info2/openCVTutorial1CameraPreview/build/intermediates/transforms/dex/debug/folders/1000/10/com.android.support-animated-vector-drawable-23.4.0_b2dc1269d7b86088a6b6ad0b996cc95482f8b055/classes.dex" />
+    </item>
+    <item
+        is-multidex="false"
+        jar="/home/kangyue/nxMobile/tools/sdk/extras/android/m2repository/com/android/support/support-annotations/23.4.0/support-annotations-23.4.0.jar"
+        jumboMode="false"
+        optimize="true"
+        revision="24.0.3"
+        sha1="ffbe55fdb2bb456b1485831706a9eac3300bb6b8">
+        <dex dex="/home/kangyue/nxMobile/ARProjects/Pics.Info2/openCVTutorial1CameraPreview/build/intermediates/pre-dexed/debug/support-annotations-23.4.0_bc4be5dc13298177020ed4ff79549532c5df28be.jar" />
+    </item>
+    <item
+        is-multidex="true"
+        jar="/home/kangyue/nxMobile/ARProjects/Pics.Info2/openCVTutorial1CameraPreview/build/intermediates/exploded-aar/com.android.support/support-vector-drawable/23.4.0/jars/classes.jar"
+        jumboMode="false"
+        optimize="true"
+        revision="24.0.3"
+        sha1="c2c594cace5d83a3227b2b6e658ecbfd586d3ed9">
+        <dex dex="/home/kangyue/nxMobile/ARProjects/Pics.Info2/openCVTutorial1CameraPreview/build/intermediates/transforms/dex/debug/folders/1000/10/com.android.support-support-vector-drawable-23.4.0_0c5d1d84137817cce151a959067686d30251d0f7/classes.dex" />
+    </item>
+    <item
+        is-multidex="false"
+        jar="/home/kangyue/nxMobile/ARProjects/Pics.Info2/openCVTutorial1CameraPreview/build/intermediates/exploded-aar/com.android.support/animated-vector-drawable/23.4.0/jars/classes.jar"
+        jumboMode="false"
+        optimize="true"
+        revision="24.0.3"
+        sha1="de4db3785756bfb0915a9f59a9b3f2fea7407be4">
+        <dex dex="/home/kangyue/nxMobile/ARProjects/Pics.Info2/openCVTutorial1CameraPreview/build/intermediates/pre-dexed/debug/com.android.support-animated-vector-drawable-23.4.0_b2dc1269d7b86088a6b6ad0b996cc95482f8b055.jar" />
+    </item>
+    <item
+        is-multidex="false"
+        jar="/home/kangyue/nxMobile/ARProjects/Pics.Info2/openCVTutorial1CameraPreview/libs/android-support-v4.jar"
+        jumboMode="false"
+        optimize="true"
+        revision="24.0.3"
+        sha1="b6c138ba72ce38beda559df33d369856854fd6f5">
+        <dex dex="/home/kangyue/nxMobile/ARProjects/Pics.Info2/openCVTutorial1CameraPreview/build/intermediates/pre-dexed/debug/android-support-v4_cd56f5dd94cb3ec8b41787bbdaff6db651a54765.jar" />
+    </item>
+    <item
+        is-multidex="false"
+        jar="/home/kangyue/nxMobile/ARProjects/Pics.Info2/openCVTutorial1CameraPreview/build/intermediates/exploded-aar/com.android.support/support-v4/23.4.0/jars/libs/internal_impl-23.4.0.jar"
+        jumboMode="false"
+        optimize="true"
+        revision="24.0.3"
+        sha1="ea3c07504d2c8f4b13aa17c45c1b68ed9c1c3674">
+        <dex dex="/home/kangyue/nxMobile/ARProjects/Pics.Info2/openCVTutorial1CameraPreview/build/intermediates/pre-dexed/debug/internal_impl-23.4.0_81651ae27b4b462fbe7c0454f9686e2aecd340cc.jar" />
+    </item>
+
+</items>
