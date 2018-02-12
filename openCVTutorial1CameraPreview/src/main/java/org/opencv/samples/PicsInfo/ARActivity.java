@@ -254,7 +254,7 @@ public class ARActivity extends Activity implements CvCameraViewListener2 {
 
 		}
 
-        setContentView(R.layout.tutorial1_surface_view);
+        setContentView(R.layout.activity_ar);
 
         mOpenCvCameraView = (CameraBridgeViewBase) findViewById(R.id.tutorial1_activity_java_surface_view);
 
@@ -791,9 +791,5 @@ Boolean isVertical = false;
 			return null;
 		}
 	}
-
-
-
-
 
 }

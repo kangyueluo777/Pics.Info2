@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string msgid="4600421777120114993" name="abc_action_bar_home_description">"瀏覽首頁"</string>
+    <string msgid="1397052879051804371" name="abc_action_bar_home_description_format">"%1$s：%2$s"</string>
+    <string msgid="6623331958280229229" name="abc_action_bar_home_subtitle_description_format">"%1$s - %2$s：%3$s"</string>
+    <string msgid="1594238315039666878" name="abc_action_bar_up_description">"向上瀏覽"</string>
+    <string msgid="3588849162933574182" name="abc_action_menu_overflow_description">"更多選項"</string>
+    <string msgid="4076576682505996667" name="abc_action_mode_done">"完成"</string>
+    <string msgid="7468859129482906941" name="abc_activity_chooser_view_see_all">"查看全部"</string>
+    <string msgid="2031811694353399454" name="abc_activitychooserview_choose_application">"選擇應用程式"</string>
+    <string msgid="121134116657445385" name="abc_capital_off">"關閉"</string>
+    <string msgid="3405795526292276155" name="abc_capital_on">"開啟"</string>
+    <string msgid="7723749260725869598" name="abc_search_hint">"搜尋…"</string>
+    <string msgid="3691816814315814921" name="abc_searchview_description_clear">"清除查詢"</string>
+    <string msgid="2550479030709304392" name="abc_searchview_description_query">"搜尋查詢"</string>
+    <string msgid="8264924765203268293" name="abc_searchview_description_search">"搜尋"</string>
+    <string msgid="8928215447528550784" name="abc_searchview_description_submit">"提交查詢"</string>
+    <string msgid="893419373245838918" name="abc_searchview_description_voice">"語音搜尋"</string>
+    <string msgid="3421042268587513524" name="abc_shareactionprovider_share_with">"選擇分享對象"</string>
+    <string msgid="7165123711973476752" name="abc_shareactionprovider_share_with_application">"與「%s」分享"</string>
+    <string msgid="1603543279005712093" name="abc_toolbar_collapse_description">"收合"</string>
+    <string name="about">dev.peter ： Pic.Info 透過擴增實境的技術，\n呈現字畫的相關資訊，讓使用者對於字畫\n有更深入的了解。</string>
+    <string name="app_name">Pics.info</string>
+    <string name="bitan_des">畫中藍色調變\n化的潭面與天\n空、遠景，相\n互呼應，層次\n豐富，微微蕩\n漾的水面光景\n，充滿魅力。</string>
+    <string name="bitan_title">碧潭</string>
+    <string name="bridge_des">水中的映景光\n色明亮，與藍\n天相對，佔畫\n面的一大部分\n，反映出春天\n一般的綠意與\n生氣。</string>
+    <string name="bridge_title">橋</string>
+    <string name="chengpo_des">寺廟建築鮮\n艷的紅黑色\n與天空的湛\n藍色對比，\n以及尖翹飛揚的\n弧形殿脊，表\n現出寺廟建\n築的壯麗與\n喧鬧氣氛。</string>
+    <string name="chengpo_title">廟口</string>
+    <string name="chiayi_des">畫面中活潑的雞群與人物都退避道旁，讓街道筆直地伸向遠方的地平線，並與電線桿會合。</string>
+    <string name="chiayi_park_des">鳳凰樹枝攀緣至池面，\n玲瓏曼妙，彷彿披著金\n黃色的羽毛。帶著紅冠\n的丹頂鶴，又像是一盞\n盞明亮的燈光擎亮在畫\n幅之前，效果極為華麗\n，池中的白鵝悠游其\n，怡然自得。</string>
+    <string name="chiayi_park_title">嘉義公園</string>
+    <string name="chiayi_title">嘉義街外</string>
+    <string name="clean_des">生動的線條，與充滿寓意的空間表現，使整個畫面顯現出獨特的吸引力。</string>
+    <string name="clean_title">清流</string>
+    <string name="family_des">雖然一家人親密地\n湊在一塊兒，但全\n幅畫如構圖上仍有\n些許不安定感，外\n來的威脅與大環境\n的動盪隱伏於其背\n後。</string>
+    <string name="family_title">我的家庭</string>
+    <string name="school_des">畫中的長榮女中二層樓\n校舍建築揉和中西的作\n風，在參天古木的陪襯\n下顯得無限莊嚴。此畫\n以碧綠的前庭為前景，\n一大片的綠地上有幾棵\n樹木，有高有矮，還有\n一條弧形的小徑。長榮\n女中校舍建築物在碧綠\n草地及藍天的烘托下，\n顯得壯觀而寧靜。</string>
+    <string name="school_title">長榮女中學生宿舍</string>
+    <string name="shanghai_des">龐大高聳的圓環雕像立\n於畫面中央，後方擁擠\n的建築物，街道上往來\n的人們，呈現上海碼頭\n的熱鬧與紛亂的景象。</string>
+    <string name="shanghai_title">上海碼頭</string>
+    <string msgid="2869576371154716097" name="status_bar_notification_info_overflow">"999+"</string>
+    <string name="summer_street_des">全幅多用墨綠\n暗調子，使得\n樸素的房舍彷\n彿籠罩在金黃\n色調中，典雅\n而輝煌。</string>
+    <string name="summer_street_title">夏日街景</string>
+    <string name="water_pool_des">一對佇立於農舍水塘前\n的父子，小孩拉著父親\n的手，父子二人背對著\n畫面，望向水塘的對岸\n。水塘中湛藍的水色朦\n朧地映現著綠樹與屋。</string>
+    <string name="water_pool_title">池畔</string>
+</resources>

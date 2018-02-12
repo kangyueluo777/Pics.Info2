@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:background="@drawable/background">
+
+
+    <TextView
+        android:paddingTop="20dp"
+        android:id="@+id/title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginLeft="85dp"
+        android:text="陳澄波畫展"
+        android:layout_weight="1"
+        android:textAppearance="@style/TextAppearance.AppCompat.Display2"
+        android:typeface="monospace" />
+
+
+
+    <LinearLayout
+        android:paddingTop="50dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="2"
+        android:layout_marginTop="55dp"
+        android:layout_marginRight="30dp"
+        android:orientation="vertical">
+
+        <Button
+            android:id="@+id/btn_ar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/darker_gray"
+            android:textSize="28dp"
+            android:text="AR 畫作導覽"/>
+
+        <Button
+            android:layout_marginTop="24dp"
+            android:id="@+id/btn_GPS"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/darker_gray"
+            android:textSize="28dp"
+            android:text="GPS室外引導"/>
+
+        <Button
+            android:id="@+id/btn_about"
+            android:layout_marginTop="24dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/darker_gray"
+            android:textSize="28dp"
+            android:text="關於App"/>
+
+    </LinearLayout>
+
+
+
+
+</LinearLayout>
